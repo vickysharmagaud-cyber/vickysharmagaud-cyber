@@ -54,25 +54,95 @@ Aspiring Software Engineer | Backend Developer | AI/ML Enthusiast
 
 ## Featured Projects
 
-### [High-Performance Matching Engine](https://github.com/vickysharmagaud-cyber/Matching-engine)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A C++ order matching engine focused on algorithmic trading systems and performance-oriented software engineering.
+### High-Performance Matching Engine
 
-**Tech Stack:** C++, CMake, Data Structures and Algorithms
+**Systems Engineering | Algorithmic Trading**
+
+A C++ order matching engine exploring performance-oriented software engineering and trading infrastructure.
+
+**Engineering Focus**
+- Order matching algorithms
+- Data structures
+- Performance benchmarking
+- Modular C++ architecture
+
+**Tech Stack**
+
+`C++` `CMake` `Algorithms`
+
+[Explore Repository](https://github.com/vickysharmagaud-cyber/Matching-engine)
+
+</td>
+<td width="50%" valign="top">
 
 ### AthliX
 
-An AI-powered sports talent assessment platform designed to analyze cricket batting performance and provide personalized feedback.
+**Artificial Intelligence | Computer Vision**
 
-**Tech Stack:** Python, FastAPI, React, MediaPipe, LLM
+An AI-powered sports talent assessment platform focused on cricket batting performance.
 
-### [Project FORESIGHT](https://github.com/vickysharmagaud-cyber/Project-FORESIGHT)
+**Engineering Focus**
+- Human pose estimation
+- Performance scoring
+- AI-generated feedback
+- REST API integration
 
-AI-powered demand forecasting and inventory optimization platform.
+**Tech Stack**
 
-**Tech Stack:** Python, Machine Learning, Streamlit
+`Python` `FastAPI` `React` `MediaPipe`
 
----
+[Explore Repository](https://github.com/vickysharmagaud-cyber/AthliX)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Project FORESIGHT
+
+**Machine Learning | Predictive Analytics**
+
+A demand forecasting and inventory risk assessment platform designed to support data-driven decisions.
+
+**Engineering Focus**
+- Random Forest forecasting
+- Inventory risk assessment
+- Data visualization
+- Interactive dashboards
+
+**Tech Stack**
+
+`Python` `Pandas` `Scikit-learn` `Streamlit`
+
+[Explore Repository](https://github.com/vickysharmagaud-cyber/Project-FORESIGHT)
+
+</td>
+<td width="50%" valign="top">
+
+### Data Structures & Algorithms
+
+**Problem Solving | Algorithmic Thinking**
+
+Strengthening computer science fundamentals through consistent problem-solving practice in Java.
+
+**Current Focus**
+- Arrays and strings
+- Binary search
+- Sorting algorithms
+- Time and space complexity
+- Advanced data structures
+
+**Tech Stack**
+
+`Java` `DSA` `Problem Solving`
+
+</td>
+</tr>
+</table>
 
 ## GitHub Activity
 
